@@ -1,0 +1,34 @@
+ @import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+*{
+    margin:0;
+    padding:0;
+}
+ body{
+    background-image:url("https://res.cloudinary.com/dwqlcy8ah/image/upload/v1764821370/Screenshot_2025-12-04_093908_prosra.jpg");
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+.overlay {
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    height:100vh;
+}
+
+.card{
+    font-family: Bree-Serif;
+    background-color:rgb(223, 157, 35);
+    padding:17px;
+    height:150px;
+    
+}
+button{
+    width:100px;
+    padding:7px;
+    border-radius: 7px;
+    border:white;
+    margin-top:30px;
+}
+.body-text{
+    margin-top:10px;
+}
